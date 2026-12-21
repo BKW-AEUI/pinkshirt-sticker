@@ -1,0 +1,19 @@
+# 子どもが作ったシールや記録
+output/
+
+# 暗証番号などの設定
+settings.json
+
+# 仮想環境・ビルド成果物・キャッシュ
+.venv/
+venv/
+build/
+dist/
+__pycache__/
+*.pyc
+
+# 古いファイル
+_old/
+
+# ログ
+*.log
